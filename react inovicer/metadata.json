@@ -1,0 +1,5 @@
+{
+  "name": "React Invoice Generator",
+  "description": "A complete invoice-making web application built with React and Tailwind CSS. It allows users to manage clients, create normal and utility-based invoices, and store all data in the browser's local storage for offline use. Features include PDF export, printing, and a dark/light theme toggle.",
+  "requestFramePermissions": []
+}
